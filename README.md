@@ -3,7 +3,7 @@
 A minimal x86-64 assembly formatter that handles:
 - `%d` – decimal integers (via `itoa`)
 - `%s` – raw strings
-- `\n`, `\t`, `\\` escapes
+- `\n`, `\\` escapes
 - `\x41` – hex byte escapes (converts to actual byte)
 
 Built without libc. Uses only Linux syscalls (`write`, `exit`).  
