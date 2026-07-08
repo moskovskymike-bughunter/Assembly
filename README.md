@@ -1,5 +1,5 @@
 ## Assembly 
-# hex_string_and_decimal_markers
+## hex_string_and_decimal_markers
 
 A minimal x86-64 assembly formatter that handles:
 - `%d` – decimal integers (via `itoa`)
